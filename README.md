@@ -6,9 +6,18 @@ Website for **RolloutX** (https://rolloutx.tech), a technology startup building 
 
 - `index.html` — Home: platform overview, features, how it works, early access
 - `products.html` — The RolloutX Platform: Deploy, Monitor, AI Assist + technology
+- `projects.html` — Our projects with cover images
+- `reviews.html` — Early-access customer reviews
 - `about.html` — Company story, mission and company details
 - `contact.html` — Early-access / contact form (opens email to hello@rolloutx.tech)
 - `privacy.html`, `terms.html` — Legal pages
+
+## Brand assets (`assets/`)
+
+- `logo.svg` / `logo-white.svg` / `logo-mark.svg` — RolloutX logo (colour, white, mark only)
+- `cover.svg` — 1200×630 social / Open Graph cover picture
+- `hero-dashboard.svg` — dashboard illustration used on the home page
+- `project-*.svg` — project cover pictures · `avatar-*.svg` — reviewer avatars
 
 ## Tech
 

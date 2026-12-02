@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" rx="20" fill="#0f172a"/>
+  <rect width="800" height="52" fill="#1e293b"/>
+  <circle cx="30" cy="26" r="7" fill="#ef4444"/><circle cx="56" cy="26" r="7" fill="#f59e0b"/><circle cx="82" cy="26" r="7" fill="#22c55e"/>
+  <text x="120" y="32" font-family="Inter, Arial" font-size="15" fill="#94a3b8">app.rolloutx.tech/dashboard</text>
+  <rect x="28" y="76" width="230" height="110" rx="12" fill="#1e293b"/>
+  <text x="48" y="108" font-family="Inter, Arial" font-size="14" fill="#94a3b8">Deployments</text>
+  <text x="48" y="152" font-family="Inter, Arial" font-size="38" font-weight="800" fill="#ffffff">128</text>
+  <text x="120" y="152" font-family="Inter, Arial" font-size="14" fill="#22c55e">▲ 18% this month</text>
+  <rect x="282" y="76" width="230" height="110" rx="12" fill="#1e293b"/>
+  <text x="302" y="108" font-family="Inter, Arial" font-size="14" fill="#94a3b8">Uptime</text>
+  <text x="302" y="152" font-family="Inter, Arial" font-size="38" font-weight="800" fill="#ffffff">99.98%</text>
+  <rect x="536" y="76" width="236" height="110" rx="12" fill="#1e293b"/>
+  <text x="556" y="108" font-family="Inter, Arial" font-size="14" fill="#94a3b8">Failed releases</text>
+  <text x="556" y="152" font-family="Inter, Arial" font-size="38" font-weight="800" fill="#ffffff">0</text>
+  <text x="640" y="152" font-family="Inter, Arial" font-size="14" fill="#22c55e">auto-rolled back</text>
+  <rect x="28" y="210" width="744" height="180" rx="12" fill="#1e293b"/>
+  <text x="48" y="242" font-family="Inter, Arial" font-size="14" fill="#94a3b8">Response time — last 24 hours</text>
+  <polyline points="48,350 140,320 230,335 320,290 410,305 500,262 590,278 680,238 752,252" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="48,368 140,360 230,366 320,348 410,356 500,338 590,344 680,330 752,336" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <rect x="28" y="414" width="744" height="58" rx="12" fill="#14532d"/>
+  <text x="48" y="450" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#bbf7d0">✓ Deployment successful — app v2.4.1 is live in production</text>
+</svg>
