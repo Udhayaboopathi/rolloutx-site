@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4572E"/><stop offset="1" stop-color="#F2A93B"/></linearGradient></defs>
   <rect width="800" height="450" fill="url(#g)"/>
   <circle cx="720" cy="40" r="150" fill="#ffffff" opacity=".08"/><circle cx="40" cy="430" r="120" fill="#ffffff" opacity=".07"/>
   <rect x="52" y="46" width="150" height="36" rx="18" fill="#ffffff" opacity=".22"/>
   <text x="127" y="70" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">DEPLOY</text>
   <text x="52" y="140" font-family="Inter, Arial" font-size="42" font-weight="900" fill="#ffffff">RolloutX Deploy</text>
-  <text x="52" y="182" font-family="Inter, Arial" font-size="21" fill="#e0eaff">Git to production in minutes</text>
+  <text x="52" y="182" font-family="Inter, Arial" font-size="21" fill="#FFEFE3">Git to production in minutes</text>
   <rect x="60" y="230" width="52" height="70" rx="8" fill="#ffffff" opacity="0.35"/><rect x="155" y="190" width="52" height="110" rx="8" fill="#ffffff" opacity="0.48"/><rect x="250" y="210" width="52" height="90" rx="8" fill="#ffffff" opacity="0.61"/><rect x="345" y="150" width="52" height="150" rx="8" fill="#ffffff" opacity="0.74"/><rect x="440" y="170" width="52" height="130" rx="8" fill="#ffffff" opacity="0.87"/><rect x="535" y="120" width="52" height="180" rx="8" fill="#ffffff" opacity="1.0"/>
   <rect x="52" y="330" width="696" height="2" fill="#ffffff" opacity=".35"/>
 </svg>

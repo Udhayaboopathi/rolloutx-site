@@ -18,7 +18,11 @@ Website for **RolloutX** (https://rolloutx.tech), a technology startup building 
 - `cover.svg` — 1200×630 social / Open Graph cover picture
 - `hero-dashboard.svg` — dashboard illustration used on the home page
 - `project-*.svg` — project cover pictures · `avatar-*.svg` — reviewer avatars
-- `photo-team.svg`, `photo-dashboard.svg`, `photo-engineers.svg` — real photographic images for the site (photo embedded in SVG so it ships in this repo)
+- `photo-*.svg` — real photographic images for the site: team, hero, founder, dashboard, engineers (photo embedded in SVG so it ships in this repo)
+
+## Design system
+
+Warm editorial theme (Dec 2026 redesign): warm paper `#FAF5EE`, soft ink `#1E2321`, flame `#E4572E`, deep teal `#0E7C66`, marigold `#F2A93B`. Type: Fraunces for display, Inter for body, Caveat for handwritten notes. Tokens live in `styles.css` `:root`.
 
 ## Tech
 
