@@ -18,6 +18,7 @@ Website for **RolloutX** (https://rolloutx.tech), a technology startup building 
 - `cover.svg` — 1200×630 social / Open Graph cover picture
 - `hero-dashboard.svg` — dashboard illustration used on the home page
 - `project-*.svg` — project cover pictures · `avatar-*.svg` — reviewer avatars
+- `photo-team.svg`, `photo-dashboard.svg`, `photo-engineers.svg` — real photographic images for the site (photo embedded in SVG so it ships in this repo)
 
 ## Tech
 
